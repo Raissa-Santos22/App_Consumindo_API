@@ -22,5 +22,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Consumindo API"
+rootProject.name = " App Consumindo API"
 include(":app")
