@@ -39,3 +39,8 @@ A interface de consulta está implementada, porém a integração com a API aind
 ## 🎯 Objetivo
 
 Praticar o desenvolvimento de aplicativos Android e compreender conceitos importantes sobre consumo de APIs, comunicação com serviços externos, requisições HTTP e tratamento de respostas JSON.
+
+## Demonstração :
+<p align="center">
+  <img src="screenshots/tela_cep.jpeg" height = "400">
+</p>
